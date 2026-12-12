@@ -1,0 +1,113 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, Arial, sans-serif;
+  background: #f4f5fb;
+  color: #222;
+}
+
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: center;
+  background: #3b3f8f;
+  padding: 12px;
+}
+nav .marca { color: #fff; margin-right: 24px; }
+nav a {
+  color: #dfe1ff;
+  text-decoration: none;
+  padding: 6px 14px;
+  border-radius: 8px;
+}
+nav a.actual { background: #fff; color: #3b3f8f; font-weight: 600; }
+
+main { max-width: 900px; margin: 24px auto; padding: 0 16px; }
+
+/* Solo se ve la vista activa */
+.vista { display: none; }
+.vista.activa { display: block; }
+
+.tarjeta {
+  background: #fff;
+  border-radius: 12px;
+  padding: 16px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, .12);
+}
+.tarjetas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+.tarjeta h3 { margin: 0 0 4px; }
+.tarjeta .slogan { margin: 0 0 12px; font-style: italic; color: #555; }
+.tarjeta ul { padding-left: 20px; margin: 0; }
+
+.fila { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+
+select, button, input {
+  padding: 8px 12px;
+  font-size: 1rem;
+  border: 1px solid #bbb;
+  border-radius: 8px;
+}
+select { margin: 6px 0 12px; max-width: 100%; }
+button {
+  background: #3b3f8f;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+button:hover { background: #2d3070; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 12px; }
+th, td { text-align: left; padding: 10px; border-bottom: 1px solid #eee; }
+th { color: #555; }
+
+.barra { background: #e6e7f5; border-radius: 6px; height: 8px; margin-top: 4px; }
+.barra span { display: block; height: 100%; background: #3b3f8f; border-radius: 6px; }
+
+.vacio { color: #666; text-align: center; padding: 24px; }
+.error { color: #b00020; }
+
+.centro { text-align: center; justify-content: center; }
+.grande { font-size: 1.3rem; }
+.exito { color: #1b7f3b; }
+
+.secundario { background: #e3e4f3; color: #3b3f8f; }
+.secundario:hover { background: #d3d5ee; }
+.peligro { background: #c62828; }
+.peligro:hover { background: #a61f1f; }
+button:disabled { opacity: .6; cursor: not-allowed; }
+
+.campos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 12px;
+  margin-bottom: 12px;
+}
+.campos label { display: flex; flex-direction: column; gap: 4px; font-size: .9rem; }
+
+.tabla-scroll { overflow-x: auto; margin-top: 16px; }
+.acciones { white-space: nowrap; }
+.acciones button { padding: 4px 10px; font-size: .85rem; }
+
+.nombre-votante { text-align: center; font-size: 2rem; margin: 24px 0 8px; }
+
+button.candidato {
+  background: #fff;
+  color: #222;
+  border: 2px solid #3b3f8f;
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-height: 90px;
+}
+button.candidato:hover { background: #eceefe; }
+button.candidato small { font-style: italic; color: #555; }
